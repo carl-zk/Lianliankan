@@ -1,0 +1,13 @@
+# AI Assistant Setup for this project
+# This file helps the AI understand the project environment
+
+PROJECT_TYPE=lianliankan-game
+SHELL_ISSUE=powershell-no-npm
+SOLUTION=use-batch-wrappers
+
+# Available commands:
+# .\npm.bat [command] - npm wrapper
+# .\dev.bat - start dev server  
+# .\build.bat - build project
+
+# Test command: .\npm.bat --version

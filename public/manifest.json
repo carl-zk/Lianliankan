@@ -1,0 +1,22 @@
+{
+    "name": "Lianliankan Deluxe",
+    "short_name": "Lianliankan",
+    "description": "A modern take on the classic tile-matching puzzle game",
+    "start_url": "/",
+    "display": "fullscreen",
+    "orientation": "portrait",
+    "theme_color": "#1a1a1a",
+    "background_color": "#1a1a1a",
+    "icons": [
+        {
+            "src": "/images/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "/images/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Lianliankan Deluxe</string>
+    <string name="title_activity_main">Lianliankan Deluxe</string>
+    <string name="package_name">com.lianliankan.deluxe</string>
+    <string name="custom_url_scheme">com.lianliankan.deluxe</string>
+</resources>
